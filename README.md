@@ -2,7 +2,9 @@
 
 Michaël Perreault (ORCID 0009-0003-0017-7658), Independent researcher
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-30.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25798690.svg)](https://doi.org/10.5281/zenodo.25798690)
 
 A computer-assisted proof of the existence, local uniqueness, and strict exponential growth (in logarithmic time) of a complex Vishniac overstability eigenvalue of the three-dimensional spherical Sedov-Taylor blast wave at adiabatic index `gamma = 11/10` and spherical harmonic degree `ell = 40`, anchored by exact `gamma = 5/3` symmetry modes.
 

@@ -33,7 +33,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 76E99 (primary); 35Q31, 65G40, 76L05 (secondary).
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-30. DOI: [10.5281/zenodo.25798690](https://doi.org/10.5281/zenodo.25798690). Preprint. CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -154,7 +154,7 @@ We have established a computer-assisted proof of the existence, local uniqueness
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/sedov-taylor-vishniac-instability-certified; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/sedov-taylor-vishniac-instability-certified (DOI: 10.5281/zenodo.25798690).
 
 All source code, certified results, and figure scripts reside in `code/`, `lean/`, `figures/`, `intro/`, and `results/`:
 
