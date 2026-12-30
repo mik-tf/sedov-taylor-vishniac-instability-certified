@@ -1,0 +1,11 @@
+Running paired control + 8-target single-target negative-control sabotage suite:
+  [Control  0a] Unsabotaged gamma=11/10 ell=40 baseline  : rc=0 -> PASS
+  [Sabotage 1] Shifted contour misses root (W != 1)      : rc=-22 -> REJECTED (PASS)
+  [Sabotage 2] Shifted Krawczyk box fails inclusion      : rc=-14 -> REJECTED (PASS)
+  [Sabotage 3] Perturbed RH shock BC breaks Krawczyk     : rc=-14 -> REJECTED (PASS)
+  [Sabotage 4] Perturbed gamma = 1.1005 breaks Krawczyk  : rc=-14 -> REJECTED (PASS)
+  [Sabotage 5] Oversized xi_min=0.95 fails tail bound    : rc=-10 -> REJECTED (PASS)
+  [Sabotage 6] Wrong Frobenius seed fails gap guard      : rc=-11 -> REJECTED (PASS)
+  [Sabotage 7] Wrong gamma=5/3 (ell=0, s=-0.99) rejected : rc=-20 -> REJECTED (PASS)
+  [Sabotage 8] Wrong gamma=5/3 (ell=1, s=-0.39) rejected : rc=-20 -> REJECTED (PASS)
+Sabotage summary: 8 / 8 negative controls rejected cleanly.

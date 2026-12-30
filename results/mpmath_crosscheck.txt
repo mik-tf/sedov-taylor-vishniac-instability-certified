@@ -1,0 +1,17 @@
+Sedov-Taylor 60-digit mpmath independent cross-check (dps=60)
+  bg_res(5/3, 0.5)   = 6.22302e-61
+  bg_res(11/10,0.05) = 7.93434e-60
+  bg_res(11/10,0.90) = 6.33189e-61
+  gamma=5/3 ell=0 s=-1: ||w_end - w_shock||_inf = 2.68248e-37
+  gamma=5/3 ell=1 s=-2/5: lam_forb=-6.967419355481247, |D|=6.53644e-23
+  Newton it=0: |D|=5.83594e-11, |step|=8.11014e-11
+  Newton it=1: |D|=9.5727e-20, |step|=1.33031e-19
+  Newton it=2: |D|=2.57562e-37, |step|=3.57931e-37
+  Newton it=3: |D|=4.66726e-61, |step|=6.48604e-61
+  20-digit s_*.re    = 0.4870013900318123238315
+  20-digit s_*.im    = 3.212607824774601714712
+  |D(s_*)|           = 1.73939e-61
+  |D'(s_*)|^2        = 0.51780291025822912142
+  refinement |dD|    = 1.13854e-20
+  C99 Krawczyk box & |D'(s_*)|^2 strictly enclose 60-digit mpmath root: PASS
+ALL 60-DIGIT MPMATH CROSS-CHECKS PASSED

@@ -1,0 +1,23 @@
+=== lake build (Lean v4.36.0) ===
+Build completed successfully (14 jobs).
+
+=== lake env lean AxiomsCheck.lean && lake env leanchecker SedovVishniac ===
+'SedovVishniac.w2_eq_gamma_v2_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SedovVishniac.rh_mass_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SedovVishniac.rh_momentum_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SedovVishniac.rh_energy_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SedovVishniac.kc_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SedovVishniac.gamma_5_3_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SedovVishniac.gamma_11_10_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SedovVishniac.shockVec53_ell0_m1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SedovVishniac.shockVec53_ell1_m2_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SedovVishniac.frobenius_ell0_m1_spectrum_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SedovVishniac.frobenius_ell1_m2_5_null_vec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SedovVishniac.frobenius_ell1_m2_5_spectrum_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SedovVishniac.ell1Cubic_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SedovVishniac.winding_int_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SedovVishniac.rouche_nonvanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SedovVishniac.contour_rouche_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SedovVishniac.krawczyk_unique_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SedovVishniac.vishniac_overstability_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker SedovVishniac: exit=0 (0 sorry, 0 native_decide, 0 custom axioms)

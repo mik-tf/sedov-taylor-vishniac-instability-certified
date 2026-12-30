@@ -1,0 +1,34 @@
+{
+  "title": "Certified complex Vishniac overstability of the three-dimensional Sedov-Taylor blast wave",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/sedov-taylor-vishniac-instability-certified",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We give a computer-assisted proof of the existence, local uniqueness, and strict exponential growth (in logarithmic time) of a complex Vishniac overstability eigenvalue of the three-dimensional spherical Sedov-Taylor blast wave at adiabatic index gamma = 11/10 and spherical harmonic degree ell = 40. First, we certify the exact parametric Sedov-Taylor similarity background and strong-shock Rankine-Hugoniot boundary conditions, and verify the two exact damped symmetry modes at gamma = 5/3: radial time-shift invariance (ell = 0, s = -1) and spatial-translation invariance (ell = 1, s = -2/5). Second, at gamma = 11/10 and ell = 40 across a closed rectangle R_0 = [0.486, 0.488] x [3.2116, 3.2136] covered by 16 x 16 tiles, we certify a uniform Frobenius spectral gap exceeding 65 at the regular singular origin xi = 0 and a central-tail Banach contraction on (0, 0.02]. Third, a deterministic zero-libm C99 directed-rounding interval certifier (MXCSR RC = +inf, zero FMA, zero hardware square root, zero x87) integrates a degree-13 Duhamel-Taylor Lohner-QR system (order-14 remainder) across [0.02, 1] with Duhamel-Gronwall parameter-error transport, certifying the closed-contour Argument-Principle winding number W = 1 (W_iv.re subset [0.9753, 1.0280] subset (0.5, 1.5)) and a local Krawczyk enclosure trapping the unique simple eigenvalue s_* in [0.48700130, 0.48700148] + i [3.21260773, 3.21260792]. An independent 60-digit mpmath discrete integration agrees inside the C99 root and derivative boxes (discrete iterate residual |D_mp(s_num)| = 1.74e-61), a paired control and eight-target sabotage suite rejects all eight tested faults, and a standalone zero-sorry Lean 4.36.0 conditional kernel (verified with leanchecker) formalizes the Rankine-Hugoniot jump algebra, gamma = 5/3 symmetry invariants, derived Frobenius characteristic polynomials, Argument-Principle rounding, Rouche non-vanishing, and conditional Krawczyk assembly across 18 audited declarations.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "https://orcid.org/0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Sedov-Taylor blast wave",
+    "Vishniac instability",
+    "overstability",
+    "Frobenius spectral gap",
+    "Lohner-QR shooting",
+    "Argument Principle",
+    "Krawczyk enclosure",
+    "computer-assisted proof",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

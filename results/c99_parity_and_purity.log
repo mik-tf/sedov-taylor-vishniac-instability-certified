@@ -1,0 +1,40 @@
+Sedov-Taylor Certified Vishniac Instability - C99 Compiler Parity & Binary Purity Log
+Date: 2026-12-29 (UTC)
+Source: code/cert_sedov_vishniac.c (sha256: 40969ed5f7db238f52edfda066fa2a92273ffd0b2f81e5c5182698fd35960acf), code/sedov_interval.h (sha256: 65b6eb8795f6519ed738ad73a2aa1579efb3dd68dff31d52ffef4736f371334d)
+Flags: -std=c99 -Wall -Wextra -Werror -ffp-contract=off -frounding-math -fno-fast-math -mno-fma -mno-80387 -fno-builtin
+
+=== 1. GCC 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.2) ===
+cert_O2:         FMA=0 hwsqrt=0 x87=0 bad_math_sym=0 libm_elf=0 (NEEDED: libc.so.6)
+cert_O0:         FMA=0 hwsqrt=0 x87=0 bad_math_sym=0 libm_elf=0 (NEEDED: libc.so.6)
+cert_ubsan_asan: FMA=0 hwsqrt=0 x87=0 bad_math_sym=0 libm_elf=0 (NEEDED: libasan.so.8, libubsan.so.1, libc.so.6)
+nm -u cert_O2 external symbols:
+  calloc@GLIBC_2.2.5, __cxa_finalize@GLIBC_2.2.5, free@GLIBC_2.2.5, __gmon_start__,
+  _ITM_deregisterTMCloneTable, _ITM_registerTMCloneTable, __libc_start_main@GLIBC_2.34,
+  __printf_chk@GLIBC_2.3.4, __snprintf_chk@GLIBC_2.3.4, snprintf@GLIBC_2.2.5,
+  __stack_chk_fail@GLIBC_2.4, strcmp@GLIBC_2.2.5
+cert_O2.txt      sha256: 3177ef7636788161ad765228497d9961c53fdebbc2c7d6aafc207ee8b3240e88 (5762 bytes)
+cert_O0.txt      sha256: 3177ef7636788161ad765228497d9961c53fdebbc2c7d6aafc207ee8b3240e88 (5762 bytes)
+cert_ubsan_asan  sha256: 3177ef7636788161ad765228497d9961c53fdebbc2c7d6aafc207ee8b3240e88 (5762 bytes)
+sabotage_O2.txt  sha256: 6f5917b6e6f9a8bfc4316c9f502cca6b1f1c5ba15d75e49410ba1a5972508464 (893 bytes)
+sabotage_O0.txt  sha256: 6f5917b6e6f9a8bfc4316c9f502cca6b1f1c5ba15d75e49410ba1a5972508464 (893 bytes)
+GCC 13.3.0 3-way cert parity (-O0 == -O2 == UBSan+ASan): PASS (byte-identical, cmp verified)
+GCC 13.3.0 sabotage parity (-O0 == -O2, 8/8 rejected): PASS (byte-identical, cmp verified)
+
+=== 2. GCC 15.2.0 (Ubuntu 15.2.0-16ubuntu1) ===
+cert_O2:         FMA=0 hwsqrt=0 x87=0 bad_math_sym=0 libm_elf=0 (NEEDED: libc.so.6)
+cert_O0:         FMA=0 hwsqrt=0 x87=0 bad_math_sym=0 libm_elf=0 (NEEDED: libc.so.6)
+cert_ubsan_asan: FMA=0 hwsqrt=0 x87=0 bad_math_sym=0 libm_elf=0 (NEEDED: libasan.so.8, libubsan.so.1, libc.so.6)
+nm -u cert_O2 external symbols:
+  calloc@GLIBC_2.2.5, __cxa_finalize@GLIBC_2.2.5, free@GLIBC_2.2.5, __gmon_start__,
+  _ITM_deregisterTMCloneTable, _ITM_registerTMCloneTable, __libc_start_main@GLIBC_2.34,
+  __printf_chk@GLIBC_2.3.4, __snprintf_chk@GLIBC_2.3.4, snprintf@GLIBC_2.2.5,
+  __stack_chk_fail@GLIBC_2.4, strcmp@GLIBC_2.2.5
+cert_O2.txt      sha256: 3177ef7636788161ad765228497d9961c53fdebbc2c7d6aafc207ee8b3240e88 (5762 bytes)
+cert_O0.txt      sha256: 3177ef7636788161ad765228497d9961c53fdebbc2c7d6aafc207ee8b3240e88 (5762 bytes)
+cert_ubsan_asan  sha256: 3177ef7636788161ad765228497d9961c53fdebbc2c7d6aafc207ee8b3240e88 (5762 bytes)
+sabotage_O2.txt  sha256: 6f5917b6e6f9a8bfc4316c9f502cca6b1f1c5ba15d75e49410ba1a5972508464 (893 bytes)
+sabotage_O0.txt  sha256: 6f5917b6e6f9a8bfc4316c9f502cca6b1f1c5ba15d75e49410ba1a5972508464 (893 bytes)
+GCC 15.2.0 3-way cert parity (-O0 == -O2 == UBSan+ASan): PASS (byte-identical, cmp verified)
+GCC 15.2.0 cross-compiler parity (GCC 15.2.0 == GCC 13.3.0): PASS (byte-identical, cmp verified)
+GCC 15.2.0 sabotage parity (-O0 == -O2, 8/8 rejected): PASS (byte-identical, cmp verified)
+GCC 15.2.0 cross-compiler sabotage parity (GCC 15.2.0 == GCC 13.3.0): PASS (byte-identical, cmp verified)
